@@ -24,25 +24,54 @@ TypeScript cannot handle type information for `.vue` imports by default, so we r
 See [Vite Configuration Reference](https://vite.dev/config/).
 
 ## Project Setup
-
 ```sh
 bun install
 ```
 
-### Compile and Hot-Reload for Development
+## Development
 
+### ⚠️ Important: Running the Full Application
+
+This project requires both a **frontend** (Vite) and **backend** (Node server) to run simultaneously.
+
+**Run both frontend and backend together (recommended):**
+```sh
+bun run dev:all
+```
+
+This will start:
+- Frontend dev server (Vite) on the default port
+- Backend API server (nodemon) watching for changes
+
+### Running Services Individually
+
+If you need to run them separately:
+
+**Frontend only:**
 ```sh
 bun dev
 ```
 
-### Type-Check, Compile and Minify for Production
+**Backend only:**
+```sh
+bun run server
+```
 
+## Production
+
+### Type-Check, Compile and Minify for Production
 ```sh
 bun run build
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+## Code Quality
 
+### Lint with [ESLint](https://eslint.org/)
 ```sh
 bun lint
+```
+
+### Format code with Prettier
+```sh
+bun run format
 ```
